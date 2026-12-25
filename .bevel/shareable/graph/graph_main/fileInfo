@@ -1,242 +1,767 @@
 {
   "fileInfos" : [ {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_01_syntax_and_functions.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A01_pointers_dynamic_record.cpp",
     "modificationInfo" : {
-      "contentHash" : 1476164321,
-      "lastModified" : 1798203749035
+      "contentHash" : 1143410190,
+      "lastModified" : 1798213714854
     },
-    "linesOfCode" : 78
+    "linesOfCode" : 420
   }, {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_02_io_formatting_and_precision.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A02_pointers_linked_traversal.cpp",
     "modificationInfo" : {
-      "contentHash" : -1569054196,
-      "lastModified" : 1798203749122
+      "contentHash" : 1623555438,
+      "lastModified" : 1798214443495
     },
-    "linesOfCode" : 76
+    "linesOfCode" : 420
   }, {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_03_input_patterns_clinical_streams.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A03_arrays_daily_scores.cpp",
     "modificationInfo" : {
-      "contentHash" : 1924133613,
-      "lastModified" : 1798203980707
+      "contentHash" : -580836452,
+      "lastModified" : 1798214583722
     },
-    "linesOfCode" : 86
+    "linesOfCode" : 419
   }, {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_04_file_handling_patient_logs.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A04_arrays_insert_delete.cpp",
     "modificationInfo" : {
-      "contentHash" : -494224544,
-      "lastModified" : 1798203749477
+      "contentHash" : 988321966,
+      "lastModified" : 1798216303528
     },
-    "linesOfCode" : 74
+    "linesOfCode" : 355
   }, {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_05_datetime_session_timestamps.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A05_vector_patient_roster.cpp",
     "modificationInfo" : {
-      "contentHash" : 1880791416,
-      "lastModified" : 1798203751290
+      "contentHash" : 479948736,
+      "lastModified" : 1798216903424
     },
-    "linesOfCode" : 48
+    "linesOfCode" : 331
   }, {
-    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_06_enums_structs_clinical_models.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A06_vector_filter_erase.cpp",
     "modificationInfo" : {
-      "contentHash" : 142432164,
-      "lastModified" : 1798203751823
+      "contentHash" : 992890804,
+      "lastModified" : 1798216954828
     },
-    "linesOfCode" : 86
+    "linesOfCode" : 455
   }, {
-    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_01_pointers_and_memory.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A07_trees_category_hierarchy.cpp",
     "modificationInfo" : {
-      "contentHash" : 676764263,
-      "lastModified" : 1798203770293
+      "contentHash" : -2080037181,
+      "lastModified" : 1798218318598
     },
-    "linesOfCode" : 72
+    "linesOfCode" : 415
   }, {
-    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_02_smart_pointers_unique_shared.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A08_trees_bst_difficulty.cpp",
     "modificationInfo" : {
-      "contentHash" : 1537735549,
-      "lastModified" : 1798203770357
+      "contentHash" : 2022597698,
+      "lastModified" : 1798218364840
     },
-    "linesOfCode" : 63
+    "linesOfCode" : 402
   }, {
-    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_03_oop_encapsulation_devices.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A09_stack_queue_custom.cpp",
     "modificationInfo" : {
-      "contentHash" : -386878051,
-      "lastModified" : 1798203770503
+      "contentHash" : -1813354511,
+      "lastModified" : 1798218601839
     },
-    "linesOfCode" : 92
+    "linesOfCode" : 477
   }, {
-    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_04_templates_generic_metrics.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\A_fundamental\\A10_deque_schedule.cpp",
     "modificationInfo" : {
-      "contentHash" : 94498416,
-      "lastModified" : 1798203770943
+      "contentHash" : -1631711201,
+      "lastModified" : 1798218816595
     },
-    "linesOfCode" : 65
+    "linesOfCode" : 365
   }, {
-    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_05_basic_sorting_algorithms.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B01_pair_patient_score.cpp",
     "modificationInfo" : {
-      "contentHash" : 757117078,
-      "lastModified" : 1798203771433
+      "contentHash" : 2039781986,
+      "lastModified" : 1798218916691
     },
-    "linesOfCode" : 72
+    "linesOfCode" : 510
   }, {
-    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_01_lambdas_and_functional_callbacks.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B02_set_unique_registry.cpp",
     "modificationInfo" : {
-      "contentHash" : -291103416,
-      "lastModified" : 1798203983786
+      "contentHash" : -1886972132,
+      "lastModified" : 1798219260404
     },
-    "linesOfCode" : 54
+    "linesOfCode" : 308
   }, {
-    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_02_optional_variant_clinical_results.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B03_multiset_repeated_scores.cpp",
     "modificationInfo" : {
-      "contentHash" : -1239850765,
-      "lastModified" : 1798203983873
+      "contentHash" : -664005144,
+      "lastModified" : 1798219435683
     },
-    "linesOfCode" : 61
+    "linesOfCode" : 335
   }, {
-    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_03_exceptions_and_raii_guards.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B04_map_patient_records.cpp",
     "modificationInfo" : {
-      "contentHash" : -1437193237,
-      "lastModified" : 1798203786511
+      "contentHash" : -2118204307,
+      "lastModified" : 1798219537604
     },
-    "linesOfCode" : 64
+    "linesOfCode" : 300
   }, {
-    "path" : "01_cpp_fundamentals\\04_language_bridges\\O01_python_to_cpp_stl_bridge.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B05_multimap_patient_activities.cpp",
     "modificationInfo" : {
-      "contentHash" : -283231360,
-      "lastModified" : 1798203786832
+      "contentHash" : 230501483,
+      "lastModified" : 1798219672490
     },
-    "linesOfCode" : 52
+    "linesOfCode" : 311
   }, {
-    "path" : "01_cpp_fundamentals\\04_language_bridges\\O02_java_to_cpp_stl_bridge.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B06_unordered_set_duplicate_checkin.cpp",
     "modificationInfo" : {
-      "contentHash" : -1256222451,
-      "lastModified" : 1798203786983
+      "contentHash" : 175649229,
+      "lastModified" : 1798219887588
     },
-    "linesOfCode" : 58
+    "linesOfCode" : 322
   }, {
-    "path" : "02_core_dsa_tracks\\B_associative\\B02_set_unique_registry.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B07_unordered_map_fast_lookup.cpp",
     "modificationInfo" : {
-      "contentHash" : 1101385842,
-      "lastModified" : 1798202567391
+      "contentHash" : 1794362700,
+      "lastModified" : 1798220212466
     },
-    "linesOfCode" : 41
+    "linesOfCode" : 278
   }, {
-    "path" : "02_core_dsa_tracks\\C_adaptors\\C04_queue_waiting_room.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B08_unordered_multiset_score_pool.cpp",
     "modificationInfo" : {
-      "contentHash" : 1667554128,
-      "lastModified" : 1798202567442
+      "contentHash" : -659255873,
+      "lastModified" : 1798220865395
     },
-    "linesOfCode" : 51
+    "linesOfCode" : 255
   }, {
-    "path" : "02_core_dsa_tracks\\D_prefix_suffix\\D03_prefix_sum_cumulative.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B09_unordered_multimap_history.cpp",
     "modificationInfo" : {
-      "contentHash" : -798507654,
-      "lastModified" : 1798202567510
+      "contentHash" : -846239656,
+      "lastModified" : 1798221040419
     },
-    "linesOfCode" : 48
+    "linesOfCode" : 281
   }, {
-    "path" : "02_core_dsa_tracks\\E_recursion_backtracking\\E06_subset_sum_target_score.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\B_associative\\B10_container_selection_matrix.cpp",
     "modificationInfo" : {
-      "contentHash" : 18487537,
-      "lastModified" : 1798202567563
+      "contentHash" : -2107444507,
+      "lastModified" : 1798221227153
     },
-    "linesOfCode" : 37
+    "linesOfCode" : 300
   }, {
-    "path" : "02_core_dsa_tracks\\F_two_pointer_sliding_window\\F05_max_sum_subarray_k.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C01_stack_undo_manager.cpp",
     "modificationInfo" : {
-      "contentHash" : -308450757,
-      "lastModified" : 1798202567617
+      "contentHash" : 26777347,
+      "lastModified" : 1798221340050
     },
-    "linesOfCode" : 43
+    "linesOfCode" : 371
   }, {
-    "path" : "02_core_dsa_tracks\\H_sorting\\H05_merge_sort_large_logs.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C02_stack_balanced_tokens.cpp",
     "modificationInfo" : {
-      "contentHash" : -2086226491,
-      "lastModified" : 1798202567675
+      "contentHash" : 285959296,
+      "lastModified" : 1798221401877
     },
-    "linesOfCode" : 45
+    "linesOfCode" : 366
   }, {
-    "path" : "05_advanced_algorithms\\ZC_two_sat_and_network_flow\\ZC02_bipartite_matching_therapists.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C03_stack_module_navigation.cpp",
     "modificationInfo" : {
-      "contentHash" : 1322745588,
-      "lastModified" : 1798202414642
+      "contentHash" : -293107956,
+      "lastModified" : 1798221452113
     },
-    "linesOfCode" : 49
+    "linesOfCode" : 311
   }, {
-    "path" : "05_advanced_algorithms\\ZC_two_sat_and_network_flow\\ZC03_floyd_warshall_all_pairs_campus.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C04_queue_waiting_room.cpp",
     "modificationInfo" : {
-      "contentHash" : 665627622,
-      "lastModified" : 1798202414689
+      "contentHash" : 1137083591,
+      "lastModified" : 1798221530333
     },
-    "linesOfCode" : 56
+    "linesOfCode" : 304
   }, {
-    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE01_cf1000_two_teams_equal_fatigue.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C05_queue_round_robin.cpp",
     "modificationInfo" : {
-      "contentHash" : -584663652,
-      "lastModified" : 1798202551919
+      "contentHash" : 2066266670,
+      "lastModified" : 1798221586783
     },
-    "linesOfCode" : 44
+    "linesOfCode" : 334
   }, {
-    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE03_cf1400_subarray_sum_equals_k_sessions.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C06_queue_init_container.cpp",
     "modificationInfo" : {
-      "contentHash" : -1918751448,
-      "lastModified" : 1798202552045
+      "contentHash" : -837557262,
+      "lastModified" : 1798235179908
     },
-    "linesOfCode" : 30
+    "linesOfCode" : 320
   }, {
-    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE04_cf1600_dsu_on_grid_accessible_zones.cpp",
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C07_pq_max_urgency.cpp",
     "modificationInfo" : {
-      "contentHash" : 742659821,
-      "lastModified" : 1798202552087
+      "contentHash" : -305355780,
+      "lastModified" : 1798221698807
+    },
+    "linesOfCode" : 297
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C08_pq_min_lowest_score.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1746651901,
+      "lastModified" : 1798221786298
+    },
+    "linesOfCode" : 272
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C09_pq_top_k_scores.cpp",
+    "modificationInfo" : {
+      "contentHash" : 2056001767,
+      "lastModified" : 1798221836480
+    },
+    "linesOfCode" : 321
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\C_adaptors\\C10_pq_non_destructive_print.cpp",
+    "modificationInfo" : {
+      "contentHash" : -795329107,
+      "lastModified" : 1798221902628
+    },
+    "linesOfCode" : 306
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D01_freq_activity_counter.cpp",
+    "modificationInfo" : {
+      "contentHash" : 488209764,
+      "lastModified" : 1798222071265
+    },
+    "linesOfCode" : 310
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D02_freq_score_histogram.cpp",
+    "modificationInfo" : {
+      "contentHash" : 332658373,
+      "lastModified" : 1798222120784
+    },
+    "linesOfCode" : 295
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D03_prefix_sum_cumulative.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1428152988,
+      "lastModified" : 1798222435194
+    },
+    "linesOfCode" : 270
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D04_range_sum_queries.cpp",
+    "modificationInfo" : {
+      "contentHash" : -593428509,
+      "lastModified" : 1798222488550
+    },
+    "linesOfCode" : 296
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D05_suffix_sum_remaining.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1577503334,
+      "lastModified" : 1798222923326
+    },
+    "linesOfCode" : 288
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D06_equilibrium_split_day.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1176205161,
+      "lastModified" : 1798224562002
+    },
+    "linesOfCode" : 274
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D07_prefix_minimum.cpp",
+    "modificationInfo" : {
+      "contentHash" : 103172153,
+      "lastModified" : 1798224732266
+    },
+    "linesOfCode" : 242
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D08_prefix_max_records.cpp",
+    "modificationInfo" : {
+      "contentHash" : -359903171,
+      "lastModified" : 1798224847721
+    },
+    "linesOfCode" : 260
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D09_difference_array_bonus.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1924474949,
+      "lastModified" : 1798225316890
+    },
+    "linesOfCode" : 283
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\D_prefix_suffix\\D10_2d_prefix_heatmap.cpp",
+    "modificationInfo" : {
+      "contentHash" : 406281316,
+      "lastModified" : 1798226027041
+    },
+    "linesOfCode" : 308
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E01_recursion_base_case.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1551776148,
+      "lastModified" : 1798226150985
+    },
+    "linesOfCode" : 237
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E02_maze_solver_single_path.cpp",
+    "modificationInfo" : {
+      "contentHash" : 2057414909,
+      "lastModified" : 1798226252246
+    },
+    "linesOfCode" : 370
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E03_maze_all_paths_backtrack.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1797706803,
+      "lastModified" : 1798226326275
+    },
+    "linesOfCode" : 287
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E04_binary_search_recursive_iter.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1647240653,
+      "lastModified" : 1798226557357
+    },
+    "linesOfCode" : 295
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E05_binary_search_lower_bound.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1674873634,
+      "lastModified" : 1798226813258
+    },
+    "linesOfCode" : 296
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E06_subset_sum_target_score.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1688486983,
+      "lastModified" : 1798226921057
+    },
+    "linesOfCode" : 260
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E07_knapsack_session_duration.cpp",
+    "modificationInfo" : {
+      "contentHash" : 95982368,
+      "lastModified" : 1798227081162
+    },
+    "linesOfCode" : 278
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E08_n_queens_puzzle.cpp",
+    "modificationInfo" : {
+      "contentHash" : 545426037,
+      "lastModified" : 1798228074505
+    },
+    "linesOfCode" : 294
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E09_tree_depth_leaf_count.cpp",
+    "modificationInfo" : {
+      "contentHash" : -607149827,
+      "lastModified" : 1798228903627
+    },
+    "linesOfCode" : 270
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\E_recursion_backtracking\\E10_backtrack_increasing_seq.cpp",
+    "modificationInfo" : {
+      "contentHash" : 952930037,
+      "lastModified" : 1798228955251
+    },
+    "linesOfCode" : 274
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F01_two_sum_sorted.cpp",
+    "modificationInfo" : {
+      "contentHash" : -896481792,
+      "lastModified" : 1798229057901
+    },
+    "linesOfCode" : 291
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F02_merge_two_sorted.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1710310305,
+      "lastModified" : 1798229114470
+    },
+    "linesOfCode" : 276
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F03_count_smaller_elements.cpp",
+    "modificationInfo" : {
+      "contentHash" : 130136308,
+      "lastModified" : 1798230617936
+    },
+    "linesOfCode" : 271
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F04_inplace_deduplicate.cpp",
+    "modificationInfo" : {
+      "contentHash" : 605937207,
+      "lastModified" : 1798230767947
+    },
+    "linesOfCode" : 236
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F05_max_sum_subarray_k.cpp",
+    "modificationInfo" : {
+      "contentHash" : 149174851,
+      "lastModified" : 1798230882556
+    },
+    "linesOfCode" : 261
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F06_window_threshold_streaks.cpp",
+    "modificationInfo" : {
+      "contentHash" : -2124164420,
+      "lastModified" : 1798230971856
+    },
+    "linesOfCode" : 233
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F07_longest_subarray_sum_k.cpp",
+    "modificationInfo" : {
+      "contentHash" : 192486196,
+      "lastModified" : 1798231083733
+    },
+    "linesOfCode" : 232
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F08_shortest_streak_target.cpp",
+    "modificationInfo" : {
+      "contentHash" : 306549236,
+      "lastModified" : 1798231151276
+    },
+    "linesOfCode" : 258
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F09_longest_distinct_activities.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1628388213,
+      "lastModified" : 1798231254303
+    },
+    "linesOfCode" : 235
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\F_two_pointer_sliding_window\\F10_max_all_subarrays_k.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1170523085,
+      "lastModified" : 1798231340089
+    },
+    "linesOfCode" : 242
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G01_left_shift_flags.cpp",
+    "modificationInfo" : {
+      "contentHash" : 2047997741,
+      "lastModified" : 1798231426772
+    },
+    "linesOfCode" : 230
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G02_bitwise_or_enable.cpp",
+    "modificationInfo" : {
+      "contentHash" : 931640848,
+      "lastModified" : 1798231537610
+    },
+    "linesOfCode" : 225
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G03_bitwise_and_check.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1464139122,
+      "lastModified" : 1798231600936
+    },
+    "linesOfCode" : 199
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G04_bitwise_xor_toggle.cpp",
+    "modificationInfo" : {
+      "contentHash" : 885405231,
+      "lastModified" : 1798231707126
+    },
+    "linesOfCode" : 248
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G05_bitwise_not_disable.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1364053879,
+      "lastModified" : 1798231766224
+    },
+    "linesOfCode" : 174
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G06_right_shift_extract.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1932476893,
+      "lastModified" : 1798231968102
+    },
+    "linesOfCode" : 226
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G07_bit_counting_kernighan.cpp",
+    "modificationInfo" : {
+      "contentHash" : -203293201,
+      "lastModified" : 1798232072956
+    },
+    "linesOfCode" : 206
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G08_bitwise_compare_profiles.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1686477161,
+      "lastModified" : 1798232138696
+    },
+    "linesOfCode" : 215
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G09_bitmask_print_active.cpp",
+    "modificationInfo" : {
+      "contentHash" : -2053073957,
+      "lastModified" : 1798232288003
+    },
+    "linesOfCode" : 227
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\G_bitwise_masking\\G10_bitmask_subset_enumeration.cpp",
+    "modificationInfo" : {
+      "contentHash" : 2016121842,
+      "lastModified" : 1798233372778
+    },
+    "linesOfCode" : 331
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H01_bubble_sort_early_exit.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1339210041,
+      "lastModified" : 1798233628975
+    },
+    "linesOfCode" : 361
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H02_bubble_sort_stable_structs.cpp",
+    "modificationInfo" : {
+      "contentHash" : -38985133,
+      "lastModified" : 1798233697104
+    },
+    "linesOfCode" : 269
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H03_insertion_sort_online.cpp",
+    "modificationInfo" : {
+      "contentHash" : -543189186,
+      "lastModified" : 1798234114178
+    },
+    "linesOfCode" : 330
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H04_insertion_vs_bubble_nearly_sorted.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1947052715,
+      "lastModified" : 1798234169317
+    },
+    "linesOfCode" : 395
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H05_merge_sort_large_logs.cpp",
+    "modificationInfo" : {
+      "contentHash" : -600226418,
+      "lastModified" : 1798234681858
+    },
+    "linesOfCode" : 427
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H06_merge_sort_multi_key.cpp",
+    "modificationInfo" : {
+      "contentHash" : 745373753,
+      "lastModified" : 1798234760883
+    },
+    "linesOfCode" : 315
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H07_merge_sort_inversions.cpp",
+    "modificationInfo" : {
+      "contentHash" : -301311123,
+      "lastModified" : 1798234840026
+    },
+    "linesOfCode" : 406
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H08_sort_metrics_instrumentation.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1309692877,
+      "lastModified" : 1798234959999
+    },
+    "linesOfCode" : 390
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H09_sort_benchmark_chrono.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1008523380,
+      "lastModified" : 1798235014199
+    },
+    "linesOfCode" : 299
+  }, {
+    "path" : "level1_foundations\\02_core_dsa_tracks\\H_sorting\\H10_hybrid_merge_insertion.cpp",
+    "modificationInfo" : {
+      "contentHash" : -113974831,
+      "lastModified" : 1798235098366
+    },
+    "linesOfCode" : 482
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\M_clinical_statistics_and_geometry\\L01_clinical_statistics_gait_scores.cpp",
+    "modificationInfo" : {
+      "contentHash" : 159642561,
+      "lastModified" : 1798213077640
+    },
+    "linesOfCode" : 93
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\M_clinical_statistics_and_geometry\\L02_session_time_conversions.cpp",
+    "modificationInfo" : {
+      "contentHash" : 802630768,
+      "lastModified" : 1798213077722
+    },
+    "linesOfCode" : 71
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\M_clinical_statistics_and_geometry\\L05_gait_symmetry_and_bmi_metrics.cpp",
+    "modificationInfo" : {
+      "contentHash" : -490237161,
+      "lastModified" : 1798213078058
     },
     "linesOfCode" : 57
   }, {
-    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE05_cf1800_meet_in_the_middle_therapy_budget.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\N_number_theory_and_prefix_math\\M01_prefix_suffix_cumulative_progress.cpp",
     "modificationInfo" : {
-      "contentHash" : 729781150,
-      "lastModified" : 1798202552190
+      "contentHash" : -900721625,
+      "lastModified" : 1798213104155
     },
-    "linesOfCode" : 47
+    "linesOfCode" : 68
   }, {
-    "path" : "09_reusable_patterns_library\\PA_array_and_window_patterns\\PA01_sliding_window_fixed_and_variable_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\N_number_theory_and_prefix_math\\M02_gcd_lcm_therapy_cycles.cpp",
     "modificationInfo" : {
-      "contentHash" : -1380162915,
-      "lastModified" : 1798202667188
+      "contentHash" : 657565549,
+      "lastModified" : 1798213104216
     },
-    "linesOfCode" : 44
+    "linesOfCode" : 64
   }, {
-    "path" : "09_reusable_patterns_library\\PA_array_and_window_patterns\\PA02_two_pointers_converging_and_fast_slow_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\N_number_theory_and_prefix_math\\M03_number_theory_and_digit_utils.cpp",
     "modificationInfo" : {
-      "contentHash" : 883083321,
-      "lastModified" : 1798202667234
+      "contentHash" : -1358829534,
+      "lastModified" : 1798213104285
     },
-    "linesOfCode" : 44
+    "linesOfCode" : 115
   }, {
-    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB01_binary_search_lower_upper_and_predicate_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\N_number_theory_and_prefix_math\\M04_sieve_and_modular_checksums.cpp",
     "modificationInfo" : {
-      "contentHash" : 395020769,
-      "lastModified" : 1798202667313
+      "contentHash" : -1510421816,
+      "lastModified" : 1798213112429
     },
-    "linesOfCode" : 43
+    "linesOfCode" : 67
   }, {
-    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB02_bfs_shortest_hop_and_level_order_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\O_recursion_and_backtracking_deep_dive\\N01_factorial_fibonacci_milestones.cpp",
     "modificationInfo" : {
-      "contentHash" : -903445000,
-      "lastModified" : 1798202667386
+      "contentHash" : 1753748926,
+      "lastModified" : 1798213104410
     },
-    "linesOfCode" : 36
+    "linesOfCode" : 60
   }, {
-    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB03_dfs_traversal_and_backtracking_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\O_recursion_and_backtracking_deep_dive\\N02_recursion_backtracking_rehab_routes.cpp",
     "modificationInfo" : {
-      "contentHash" : -325911948,
-      "lastModified" : 1798202667422
+      "contentHash" : 1721586461,
+      "lastModified" : 1798213104487
     },
-    "linesOfCode" : 34
+    "linesOfCode" : 80
   }, {
-    "path" : "09_reusable_patterns_library\\PC_dp_and_greedy_patterns\\PC01_dp_1d_rolling_and_knapsack_pattern.cpp",
+    "path" : "level1_foundations\\03_math_and_recursion\\O_recursion_and_backtracking_deep_dive\\N03_recursive_sort_assessment_scores.cpp",
     "modificationInfo" : {
-      "contentHash" : 1180395540,
-      "lastModified" : 1798202681437
+      "contentHash" : 719133769,
+      "lastModified" : 1798213104561
     },
-    "linesOfCode" : 37
+    "linesOfCode" : 65
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\O_recursion_and_backtracking_deep_dive\\N04_subsets_and_therapy_combos.cpp",
+    "modificationInfo" : {
+      "contentHash" : 638196916,
+      "lastModified" : 1798213104649
+    },
+    "linesOfCode" : 61
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\P_linear_algebra_and_matrices\\P01_matrix_operations_and_transpose.cpp",
+    "modificationInfo" : {
+      "contentHash" : -6423339,
+      "lastModified" : 1798213243583
+    },
+    "linesOfCode" : 92
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\P_linear_algebra_and_matrices\\P02_matrix_exponentiation_and_recurrences.cpp",
+    "modificationInfo" : {
+      "contentHash" : -731215123,
+      "lastModified" : 1798213243645
+    },
+    "linesOfCode" : 63
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\P_linear_algebra_and_matrices\\P03_vectors_dot_cross_and_projections.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1299702362,
+      "lastModified" : 1798213243699
+    },
+    "linesOfCode" : 75
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\Q_probability_combinatorics_and_bitwise_math\\Q01_combinatorics_ncr_npr_catalan.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1973328238,
+      "lastModified" : 1798213243756
+    },
+    "linesOfCode" : 77
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\Q_probability_combinatorics_and_bitwise_math\\Q02_probability_expected_value_and_bayes.cpp",
+    "modificationInfo" : {
+      "contentHash" : -106429834,
+      "lastModified" : 1798213243815
+    },
+    "linesOfCode" : 68
+  }, {
+    "path" : "level1_foundations\\03_math_and_recursion\\Q_probability_combinatorics_and_bitwise_math\\Q03_bitwise_math_popcount_and_gray_code.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1519773871,
+      "lastModified" : 1798213243868
+    },
+    "linesOfCode" : 83
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I01_dynamic_array_motor_scores.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1431124523,
+      "lastModified" : 1798208099833
+    },
+    "linesOfCode" : 477
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I02_linked_list_therapy_chain.cpp",
+    "modificationInfo" : {
+      "contentHash" : 148207805,
+      "lastModified" : 1798209181731
+    },
+    "linesOfCode" : 411
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I03_doubly_linked_list_session_nav.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1444061984,
+      "lastModified" : 1798207873104
+    },
+    "linesOfCode" : 489
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I04_stack_exercise_undo.cpp",
+    "modificationInfo" : {
+      "contentHash" : 192150125,
+      "lastModified" : 1798208278780
+    },
+    "linesOfCode" : 156
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I05_queue_linear_clinic_intake.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1556832342,
+      "lastModified" : 1798209182702
+    },
+    "linesOfCode" : 118
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I06_queue_circular_device_buffer.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1032264566,
+      "lastModified" : 1798208278888
+    },
+    "linesOfCode" : 109
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\I_linear_structures\\I07_deque_double_ended_triage.cpp",
+    "modificationInfo" : {
+      "contentHash" : 428727837,
+      "lastModified" : 1798208278946
+    },
+    "linesOfCode" : 73
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\J_trees_hashing_and_ranges\\J01_hash_table_chaining_patients.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1766197257,
+      "lastModified" : 1798207474871
+    },
+    "linesOfCode" : 105
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\J_trees_hashing_and_ranges\\J02_binary_search_tree_gmfcs_index.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1361632700,
+      "lastModified" : 1798207475007
+    },
+    "linesOfCode" : 133
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\J_trees_hashing_and_ranges\\J03_binary_heap_priority_scheduler.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1053702284,
+      "lastModified" : 1798207475863
+    },
+    "linesOfCode" : 97
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\J_trees_hashing_and_ranges\\J04_static_range_queries_telemetry.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1908689489,
+      "lastModified" : 1798207476165
+    },
+    "linesOfCode" : 102
+  }, {
+    "path" : "level2_advanced\\01_data_structures_deep_dive\\J_trees_hashing_and_ranges\\J05_segment_tree_point_update_scores.cpp",
+    "modificationInfo" : {
+      "contentHash" : 951860430,
+      "lastModified" : 1798207476469
+    },
+    "linesOfCode" : 91
   } ],
   "appVersion" : "1.3.0"
 }
