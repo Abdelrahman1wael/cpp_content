@@ -1,0 +1,242 @@
+{
+  "fileInfos" : [ {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_01_syntax_and_functions.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1476164321,
+      "lastModified" : 1798203749035
+    },
+    "linesOfCode" : 78
+  }, {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_02_io_formatting_and_precision.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1569054196,
+      "lastModified" : 1798203749122
+    },
+    "linesOfCode" : 76
+  }, {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_03_input_patterns_clinical_streams.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1924133613,
+      "lastModified" : 1798203980707
+    },
+    "linesOfCode" : 86
+  }, {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_04_file_handling_patient_logs.cpp",
+    "modificationInfo" : {
+      "contentHash" : -494224544,
+      "lastModified" : 1798203749477
+    },
+    "linesOfCode" : 74
+  }, {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_05_datetime_session_timestamps.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1880791416,
+      "lastModified" : 1798203751290
+    },
+    "linesOfCode" : 48
+  }, {
+    "path" : "01_cpp_fundamentals\\01_syntax_and_io\\00_06_enums_structs_clinical_models.cpp",
+    "modificationInfo" : {
+      "contentHash" : 142432164,
+      "lastModified" : 1798203751823
+    },
+    "linesOfCode" : 86
+  }, {
+    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_01_pointers_and_memory.cpp",
+    "modificationInfo" : {
+      "contentHash" : 676764263,
+      "lastModified" : 1798203770293
+    },
+    "linesOfCode" : 72
+  }, {
+    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_02_smart_pointers_unique_shared.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1537735549,
+      "lastModified" : 1798203770357
+    },
+    "linesOfCode" : 63
+  }, {
+    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_03_oop_encapsulation_devices.cpp",
+    "modificationInfo" : {
+      "contentHash" : -386878051,
+      "lastModified" : 1798203770503
+    },
+    "linesOfCode" : 92
+  }, {
+    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_04_templates_generic_metrics.cpp",
+    "modificationInfo" : {
+      "contentHash" : 94498416,
+      "lastModified" : 1798203770943
+    },
+    "linesOfCode" : 65
+  }, {
+    "path" : "01_cpp_fundamentals\\02_memory_and_oop\\01_05_basic_sorting_algorithms.cpp",
+    "modificationInfo" : {
+      "contentHash" : 757117078,
+      "lastModified" : 1798203771433
+    },
+    "linesOfCode" : 72
+  }, {
+    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_01_lambdas_and_functional_callbacks.cpp",
+    "modificationInfo" : {
+      "contentHash" : -291103416,
+      "lastModified" : 1798203983786
+    },
+    "linesOfCode" : 54
+  }, {
+    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_02_optional_variant_clinical_results.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1239850765,
+      "lastModified" : 1798203983873
+    },
+    "linesOfCode" : 61
+  }, {
+    "path" : "01_cpp_fundamentals\\03_modern_cpp17\\03_03_exceptions_and_raii_guards.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1437193237,
+      "lastModified" : 1798203786511
+    },
+    "linesOfCode" : 64
+  }, {
+    "path" : "01_cpp_fundamentals\\04_language_bridges\\O01_python_to_cpp_stl_bridge.cpp",
+    "modificationInfo" : {
+      "contentHash" : -283231360,
+      "lastModified" : 1798203786832
+    },
+    "linesOfCode" : 52
+  }, {
+    "path" : "01_cpp_fundamentals\\04_language_bridges\\O02_java_to_cpp_stl_bridge.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1256222451,
+      "lastModified" : 1798203786983
+    },
+    "linesOfCode" : 58
+  }, {
+    "path" : "02_core_dsa_tracks\\B_associative\\B02_set_unique_registry.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1101385842,
+      "lastModified" : 1798202567391
+    },
+    "linesOfCode" : 41
+  }, {
+    "path" : "02_core_dsa_tracks\\C_adaptors\\C04_queue_waiting_room.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1667554128,
+      "lastModified" : 1798202567442
+    },
+    "linesOfCode" : 51
+  }, {
+    "path" : "02_core_dsa_tracks\\D_prefix_suffix\\D03_prefix_sum_cumulative.cpp",
+    "modificationInfo" : {
+      "contentHash" : -798507654,
+      "lastModified" : 1798202567510
+    },
+    "linesOfCode" : 48
+  }, {
+    "path" : "02_core_dsa_tracks\\E_recursion_backtracking\\E06_subset_sum_target_score.cpp",
+    "modificationInfo" : {
+      "contentHash" : 18487537,
+      "lastModified" : 1798202567563
+    },
+    "linesOfCode" : 37
+  }, {
+    "path" : "02_core_dsa_tracks\\F_two_pointer_sliding_window\\F05_max_sum_subarray_k.cpp",
+    "modificationInfo" : {
+      "contentHash" : -308450757,
+      "lastModified" : 1798202567617
+    },
+    "linesOfCode" : 43
+  }, {
+    "path" : "02_core_dsa_tracks\\H_sorting\\H05_merge_sort_large_logs.cpp",
+    "modificationInfo" : {
+      "contentHash" : -2086226491,
+      "lastModified" : 1798202567675
+    },
+    "linesOfCode" : 45
+  }, {
+    "path" : "05_advanced_algorithms\\ZC_two_sat_and_network_flow\\ZC02_bipartite_matching_therapists.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1322745588,
+      "lastModified" : 1798202414642
+    },
+    "linesOfCode" : 49
+  }, {
+    "path" : "05_advanced_algorithms\\ZC_two_sat_and_network_flow\\ZC03_floyd_warshall_all_pairs_campus.cpp",
+    "modificationInfo" : {
+      "contentHash" : 665627622,
+      "lastModified" : 1798202414689
+    },
+    "linesOfCode" : 56
+  }, {
+    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE01_cf1000_two_teams_equal_fatigue.cpp",
+    "modificationInfo" : {
+      "contentHash" : -584663652,
+      "lastModified" : 1798202551919
+    },
+    "linesOfCode" : 44
+  }, {
+    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE03_cf1400_subarray_sum_equals_k_sessions.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1918751448,
+      "lastModified" : 1798202552045
+    },
+    "linesOfCode" : 30
+  }, {
+    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE04_cf1600_dsu_on_grid_accessible_zones.cpp",
+    "modificationInfo" : {
+      "contentHash" : 742659821,
+      "lastModified" : 1798202552087
+    },
+    "linesOfCode" : 57
+  }, {
+    "path" : "06_competitive_codeforces_cp\\ZE_cf_problem_solving_challenges\\ZE05_cf1800_meet_in_the_middle_therapy_budget.cpp",
+    "modificationInfo" : {
+      "contentHash" : 729781150,
+      "lastModified" : 1798202552190
+    },
+    "linesOfCode" : 47
+  }, {
+    "path" : "09_reusable_patterns_library\\PA_array_and_window_patterns\\PA01_sliding_window_fixed_and_variable_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : -1380162915,
+      "lastModified" : 1798202667188
+    },
+    "linesOfCode" : 44
+  }, {
+    "path" : "09_reusable_patterns_library\\PA_array_and_window_patterns\\PA02_two_pointers_converging_and_fast_slow_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : 883083321,
+      "lastModified" : 1798202667234
+    },
+    "linesOfCode" : 44
+  }, {
+    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB01_binary_search_lower_upper_and_predicate_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : 395020769,
+      "lastModified" : 1798202667313
+    },
+    "linesOfCode" : 43
+  }, {
+    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB02_bfs_shortest_hop_and_level_order_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : -903445000,
+      "lastModified" : 1798202667386
+    },
+    "linesOfCode" : 36
+  }, {
+    "path" : "09_reusable_patterns_library\\PB_tree_graph_and_search_patterns\\PB03_dfs_traversal_and_backtracking_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : -325911948,
+      "lastModified" : 1798202667422
+    },
+    "linesOfCode" : 34
+  }, {
+    "path" : "09_reusable_patterns_library\\PC_dp_and_greedy_patterns\\PC01_dp_1d_rolling_and_knapsack_pattern.cpp",
+    "modificationInfo" : {
+      "contentHash" : 1180395540,
+      "lastModified" : 1798202681437
+    },
+    "linesOfCode" : 37
+  } ],
+  "appVersion" : "1.3.0"
+}
